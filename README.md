@@ -2,7 +2,7 @@
 
 Desarrollador full-stack junior en Gran Canaria. Construyo aplicaciones web con React, Next.js, Node y TypeScript, y llevo la IA a producción: agentes LLM, automatización y herramientas internas.
 
-Ahora mismo en **iabot** (Iluzona Innova SL), donde desarrollo, en un equipo de dos, la plataforma de empleados IA (un director IA coordina agentes especializados que ejecutan tareas en entornos aislados) e iabot Studio, que genera aplicaciones web desde lenguaje natural. También he puesto en producción un ERP/CRM a medida.
+Ahora mismo en **iabot** (Iluzona Innova SL), donde desarrollo la plataforma de empleados IA (un director IA coordina agentes especializados que ejecutan tareas en entornos aislados) e iabot Studio, que genera aplicaciones web desde lenguaje natural. También he puesto en producción un ERP/CRM a medida.
 
 Busco puesto **remoto** como desarrollador full-stack o AI developer junior.
 
