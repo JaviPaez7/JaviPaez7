@@ -8,19 +8,19 @@ Construyo aplicaciones web con React, Next.js, Node y TypeScript, y llevo la IA 
 
 ## Ahora: iabot
 
-En **iabot** (Iluzona Innova SL), desde abril de 2026, desarrollo la plataforma de empleados IA e iabot Studio. También he puesto en producción un ERP/CRM a medida.
+En **iabot** (Iluzona Innova SL), desde abril de 2026, desarrollo la plataforma de empleados IA. También he puesto en producción un ERP/CRM a medida.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://hub.iabot.io/hub-bot/login"><img src="assets/iabot.webp" alt="Panel de iabot con varios empleados IA y el escritorio de uno de ellos"></a>
-<br><b>Empleados IA</b><br>
-Un director IA coordina agentes especializados que ejecutan tareas en entornos aislados.
 </td>
 <td width="50%" valign="top">
-<a href="https://iabot.io/"><img src="assets/iabot-studio.webp" alt="iabot Studio con el copiloto a la izquierda y la aplicación generada a la derecha"></a>
-<br><b>iabot Studio</b><br>
-Genera aplicaciones web completas desde lenguaje natural.
+<b>Empleados IA</b><br>
+Un director IA coordina agentes especializados que ejecutan tareas en entornos aislados.
+<br><br>
+<b>ERP/CRM a medida</b><br>
+Integrado con Holded para presupuestos, catálogo y auditoría.
 </td>
 </tr>
 </table>
